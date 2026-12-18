@@ -46,11 +46,11 @@ h2{font-size:20px;margin:22px 0 10px}.toolbar{display:flex;gap:8px;flex-wrap:wra
 <input id="file" type="file" accept="application/json" hidden>
 <button class="btn" id="reset">Alles zurücksetzen</button>
 </div>
-<p class="footer">Deine Häkchen werden lokal in diesem Browser gespeichert. Exportiere regelmäßig ein Backup. Die Website ist eine lokale Datei und nicht öffentlich gehostet; ich kann deine Einträge nicht automatisch live sehen.</p>
+<p class="footer">Klimmzüge: Beende jeden Satz, bevor die Technik zerfällt. Wenn noch kein vollständiger Klimmzug klappt, nutze kontrollierte negative Wiederholungen oder leichte Fußunterstützung. Deine Häkchen werden lokal in diesem Browser gespeichert. Exportiere regelmäßig ein Backup. Die Website ist eine lokale Datei und nicht öffentlich gehostet; ich kann deine Einträge nicht automatisch live sehen.</p>
 </main>
 <script>
 const start=new Date(2026,11,14), total=84;
-const A=[["Liegestütze","2–3 × 8–15"],["Kurzhantel-Floor-Press","2–3 × 10–15"],["Einarmiges Rudern","2–3 × 10–15 je Seite"],["Seitheben","2 × 12–20"],["Bizepscurls","2 × 10–15"],["Trizeps-Extensions","2 × 10–15"]];
+const A=[["Liegestütze","2–3 × 8–15"],["Kurzhantel-Floor-Press","2–3 × 10–15"],["Einarmiges Rudern","2–3 × 10–15 je Seite"],["Seitheben","2 × 12–20"],["Bizepscurls","2 × 10–15"],["Trizeps-Extensions","2 × 10–15"],["Klimmzüge","3 Sätze · so viele saubere Wiederholungen wie möglich · 2–3 Min. Pause (bei Bedarf negative/unterstützte Wiederholungen)"]];
 const B=[["Kurzhantel-Schulterdrücken","2–3 × 8–12"],["Vorgebeugtes Rudern","2–3 × 10–15"],["Rumänisches Kreuzheben","2–3 × 10–15"],["Hammer-Curls","2 × 10–15"],["Enges Liegestützen","2 × 8–12"],["Kniebeugen","2 × 10–15"]];
 const REST=[["10–20 Minuten lockere Bewegung","Spaziergang oder leichte Aktivität"],["Mobilität","5–10 Minuten locker bewegen"],["Regeneration","Schlaf, Essen und ausreichend trinken"]];
 let state=JSON.parse(localStorage.getItem("transform12")||'{"checks":{},"measurements":{}}'),week=0;
